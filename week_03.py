@@ -453,7 +453,7 @@ def toon_bestelling():
     print(f"Totaalbedrag: €{totaal:.2f}")
 
 
-print("Welkom bij Restaurant ChatGPT!")
+print("Welkom bij Restaurant")
 
 while True:
     print("\n========== HOOFDMENU ==========")
